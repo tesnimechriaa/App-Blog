@@ -1,0 +1,30 @@
+{
+  "name": "app-blog",
+  "version": "1.0.0",
+  "description": "MEAN Stack Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "MongoDB",
+    "Mongouse",
+    "Express",
+    "et",
+    "nodemon"
+  ],
+  "license": "MIT",
+  "author": "najwa saidi",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0",
+    "slugify": "^1.6.9"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

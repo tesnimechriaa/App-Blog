@@ -1,0 +1,6 @@
+node_modules/ 
+.angular/ 
+dist/ 
+.vscode/ 
+frontAppBlog/node_modules/ 
+.env 
